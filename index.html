@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshBite – Explore Menu</title>
+    
+    <link rel="stylesheet" href="./index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app">
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <h2>Fresh<span>Bite</span></h2>
+        </div>
+        
+        <ul class="sidebar-menu">
+            <li class="active">Dashboard</li>
+            <li><a href="./signup.html" class="nav-link">Signup</a></li>
+            
+            <li id="logoutBtn" class="logout-item">Logout</li>
+            
+            <li>Orders</li>
+            <li>Offers</li>
+            <li>Profile</li>
+        </ul>
+    </aside>
+
+    <main class="main">
+        <div class="topbar">
+            <input type="text" id="foodSearch" placeholder="Search for delicious food...">
+            
+            <div class="user-profile">
+                <span id="welcomeText">Welcome, Guest</span>
+                <div class="user-avatar">👤</div>
+            </div>
+        </div>
+
+        <h2 class="section-title">Explore Menu</h2>
+        <div id="vendorFoods" class="food-row">
+            </div>
+    </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<script type="module" src="./index.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vendor Dashboard – FreshBite</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="./vender.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app">
+
+  
+  <aside class="sidebar">
+    <h2>Fresh<span>Bite</span></h2>
+    <ul>
+      <li class="active">Dashboard</li>
+      <li>Add Food</li>
+      <li>My Foods</li>
+      <li>Orders</li>
+      <li>Profile</li>
+      <li>Logout</li>
+    </ul>
+  </aside>
+
+  
+  <main class="main">
+
+    
+    <div class="topbar">
+      <h3>Vendor Dashboard</h3>
+      <input type="text" id="foodSearch" placeholder="Search foods..." />
+      <div class="user">👤</div>
+    </div>
+
+    
+    <section class="add-food">
+      <h4>Add New Food</h4>
+      <form id="foodForm">
+        <input id="foodName" type="text" placeholder="Food name" required>
+        <input id="foodPrice" type="number" placeholder="Price" required>
+        <input id="foodImage" type="text" placeholder="Image URL" required>
+        <button type="submit">Add Food</button>
+      </form>
+    </section>
+
+    
+    <section class="food-list">
+      <h4 class="section-title">My Food Items</h4>
+      <div id="vendorFoods" class="food-row">
+        
+      </div>
+    </section>
+
+  </main>
+</div>
+
+</body>
+<script type="module" src="./vender.js"></script>
+</html>

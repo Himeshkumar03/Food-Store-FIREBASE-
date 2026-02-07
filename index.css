@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f2f4f7;
+  color: #333;
+}
+
+
+.app {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  width: 260px;
+  background: #fff;
+  padding: 30px;
+  border-right: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  color: #ff5a5f;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+.sidebar h2 span {
+  color: #111;
+}
+
+.sidebar ul li {
+  list-style: none;
+  padding: 12px 15px;
+  color: #555;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 8px;
+}
+
+.sidebar ul li.active {
+  background: #ff5a5f;
+  color: #fff;
+}
+
+.sidebar ul li:hover:not(.active) {
+  background: #fff5f5;
+  color: #ff5a5f;
+}
+
+/* MAIN CONTENT */
+
+.main {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  background: #f8f9fa;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#welcomeText {
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+}
+
+.user-avatar {
+  font-size: 24px;
+  background: #fff5f5;
+  padding: 8px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 1px solid #ff5a5f;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  background: #fff;
+  padding: 15px 25px;
+  border-radius: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+
+.topbar input {
+  width: 350px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+/* FOOD GRID */
+.food-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* FOOD CARD */
+.food-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.food-card:hover {
+  transform: translateY(-8px);
+  border-color: #ff5a5f;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.food-card img {
+  width: 100%;
+  height: 160px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.food-card h4 {
+  margin: 12px 0 5px;
+  font-size: 18px;
+}
+
+.price {
+  color: #ff5a5f;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.vendor-tag {
+  font-size: 13px;
+  color: #777;
+  margin: 10px 0;
+  display: block;
+}
+
+.order-btn {
+  width: 100%;
+  background: #ff5a5f;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.food-card:hover .order-btn {
+  background: #2d3436;
+}
+
+
+/* Sidebar Link Styles */
+
+.nav-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* Logout Button Specific Style */
+
+.logout-item {
+    cursor: pointer;
+    color: #ff5a5f !important; /* Red color for logout */
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.logout-item:hover {
+    background-color: rgba(255, 90, 95, 0.1); /* Halka red hover */
+    padding-left: 20px; /* Thoda sa shift effect */
+}
+
+/* Sidebar Menu List Padding */
+
+.sidebar-menu li {
+    padding: 12px 15px;
+    list-style: none;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}

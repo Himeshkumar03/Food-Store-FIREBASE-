@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food App Signup</title>
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+
+<div class="signup-wrapper">
+  <div class="signup-card">
+
+    <h1 class="logo">🍔 FoodApp</h1>
+    <p class="subtitle">Create your account</p>
+
+    <input type="text" placeholder="Full Name" id="fullname" required>
+    <input type="email" placeholder="Email" id="email" required>
+    <input type="password" placeholder="Password" id="password" required>
+    
+    
+    <input type="text" placeholder="Restaurant Name (For Vendors)" id="restaurant">
+    <input type="text" placeholder="Vendor Code (Optional)" id="vendorCode">
+
+    <button id="signupBtn">Sign Up</button>
+
+    <p class="footer-text">
+      Already have an account? <span><a href="./login.html">Login</a></span>
+    </p>
+
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script type="module" src="./signup.js"></script>
+</body>
+</html>

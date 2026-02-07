@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="./admin.css">
+  
+</head>
+<body>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <h2>Admin<span>Panel</span></h2>
+    <ul>
+      <li class="active">Vendors</li>
+      <li>Users</li>
+      <li>Orders</li>
+      <li>Settings</li>
+    </ul>
+  </aside>
+
+  <main class="content">
+    <h3>Pending Vendor Verification</h3>
+    <div id="pending-vendors" class="table">
+    </div>
+  </main>
+
+</div>
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script type="module" src="./admin.js"></script>
+</html>
